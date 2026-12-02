@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GBSoft · TRIPOP</title>
+<meta name="description" content="TRIPOP: Block Match Puzzle — 블록을 골라 3개를 맞추는 퍼즐. Pick blocks, match three, pop!">
+<!-- https://gb310.github.io/ 첫 화면 (저장소 gb310/gb310.github.io). 같은 저장소 루트에 app-ads.txt 가 있다. 아이콘은 SVG 로 직접 그렸다. -->
+<style>
+  :root { --paper: #f6f2e9; --card: #fffdf8; --ink: #1f2a3a; --sub: #5d6875; --line: #e4ddcf; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--paper); color: var(--ink);
+         font-family: -apple-system, "Apple SD Gothic Neo", "Noto Sans KR", "Segoe UI", sans-serif; line-height: 1.6; }
+  main { max-width: 560px; margin: 0 auto; padding: 56px 20px 48px; text-align: center; }
+  .icon { width: 128px; height: 128px; border-radius: 28px; box-shadow: 0 6px 18px rgba(31,42,58,.18); }
+  h1 { margin: 20px 0 4px; font-size: 2rem; letter-spacing: .02em; }
+  .tag { margin: 0; color: var(--sub); }
+  .card { margin: 28px 0 0; padding: 20px 22px; background: var(--card); border: 1px solid var(--line); border-radius: 18px; text-align: left; }
+  .card p { margin: 0 0 10px; }
+  .card p:last-child { margin: 0; }
+  .en { color: var(--sub); font-size: .95rem; }
+  nav { margin-top: 28px; display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; }
+  nav a { display: inline-block; padding: 10px 16px; border-radius: 999px; background: var(--ink); color: #fff; text-decoration: none; font-weight: 600; font-size: .95rem; }
+  nav a.alt { background: transparent; color: var(--ink); border: 1.5px solid var(--ink); }
+  footer { margin-top: 36px; color: var(--sub); font-size: .85rem; }
+</style>
+</head>
+<body>
+<main>
+  <svg class="icon" viewBox="0 0 128 128" role="img" aria-label="TRIPOP app icon">
+    <rect width="128" height="128" rx="28" fill="#f8ecd8"/>
+    <rect x="14" y="44" width="38" height="38" rx="9" fill="#d2453a" transform="rotate(-8 33 63)"/>
+    <circle cx="33" cy="63" r="10" fill="#fbe9d0"/>
+    <rect x="45" y="38" width="40" height="40" rx="9" fill="#efa63a"/>
+    <path d="M65 46l4.4 8.9 9.8 1.4-7.1 6.9 1.7 9.8-8.8-4.6-8.8 4.6 1.7-9.8-7.1-6.9 9.8-1.4z" fill="#fff4d6"/>
+    <rect x="77" y="44" width="38" height="38" rx="9" fill="#2f6fae" transform="rotate(8 96 63)"/>
+    <path d="M96 52l11 11-11 11-11-11z" fill="#e6f0fb"/>
+  </svg>
+  <h1>TRIPOP</h1>
+  <p class="tag">Block Match Puzzle · GBSoft</p>
+
+  <section class="card">
+    <p>블록을 골라 같은 블록 3개를 맞추는 퍼즐 게임이에요. 콤보와 블라스트로 점수를 올리고, 매일 전 세계가 같은 판으로 겨루는 오늘의 도전에서 별을 모아 보세요.</p>
+    <p class="en">Pick blocks, match three, pop! Three modes plus a Daily Challenge where everyone in the world plays the same board.</p>
+  </section>
+
+  <nav>
+    <a href="mailto:gbsoft.korea@gmail.com">문의 · Contact</a>
+    <a class="alt" href="/tripop-legal/privacy.html">개인정보처리방침 · Privacy</a>
+    <a class="alt" href="/tripop-legal/terms.html">이용약관 · Terms</a>
+  </nav>
+
+  <footer>© 2026 GBSoft · gbsoft.korea@gmail.com</footer>
+</main>
+</body>
+</html>
